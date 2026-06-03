@@ -9,24 +9,23 @@ Everything on my profile is built from scratch. No templates, no shortcuts.
 ## 🧰 Tech Stack
 
 **Languages**
-`Python` `JavaScript` `TypeScript` `HTML5` `CSS3` `SQL`
-
+`Python` `JavaScript` `TypeScript` `SQL`
+ 
 **Frontend**
-`React.js` `Redux` `Context API` `SCSS` `Responsive Design`
-
+`React.js` `Redux` `SCSS` `Responsive Design`
+ 
 **Backend**
-`Node.js` `Express.js` `FastAPI` `REST API Design`
-
+`Node.js` `Express.js` `FastAPI` `REST API`
+ 
 **AI / ML**
-`TensorFlow` `PyTorch` `Keras` `CNN` `SVM` `KNN` `Random Forest` `K-Means`
-`Logistic Regression` `Linear Regression` `Decision Tree` `EDA` `LangChain / LLM Integration`
-
+`TensorFlow` `PyTorch` `LangChain` `LLM Integration` `RAG` `CNN` `EDA`
+ 
 **Databases**
-`MongoDB` `Mongoose` `SQL` `NoSQL`
-
+`MongoDB` `PostgreSQL` `SQL` `NoSQL`
+ 
 **DevOps / Tools**
-`Git` `GitHub Actions` `CI/CD` `JWT` `Bcrypt` `Socket.IO` `Multer` `Cloudinary`
-
+`Git` `GitHub Actions` `CI/CD` `Socket.IO` `Cloudinary`
+ 
 ---
 
 ## 🙋 A Bit About Me
