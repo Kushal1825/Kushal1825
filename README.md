@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hey there 👋 I'm Kushal Kalsariya
 
-<!--
-**Kushal1825/Kushal1825** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Full Stack Developer** based in **Germany**, passionate about building clean, scalable, and meaningful software — from sleek frontends to powerful backends and AI-driven systems.
 
-Here are some ideas to get you started:
+Everything on my profile is built from scratch. No templates, no shortcuts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧰 Tech Stack
+
+**Languages**
+`Python` `JavaScript` `TypeScript` `HTML5` `CSS3` `SQL`
+
+**Frontend**
+`React.js` `Redux` `Context API` `SCSS` `Responsive Design`
+
+**Backend**
+`Node.js` `Express.js` `FastAPI` `REST API Design`
+
+**AI / ML**
+`TensorFlow` `PyTorch` `Keras` `CNN` `SVM` `KNN` `Random Forest` `K-Means`
+`Logistic Regression` `Linear Regression` `Decision Tree` `EDA` `LangChain / LLM Integration`
+
+**Databases**
+`MongoDB` `Mongoose` `SQL` `NoSQL`
+
+**DevOps / Tools**
+`Git` `GitHub Actions` `CI/CD` `JWT` `Bcrypt` `Socket.IO` `Multer` `Cloudinary`
+
+---
+
+## 🙋 A Bit About Me
+
+- 🎵 I love listening to music
+- 🐉 Huge anime fan — Dragon Ball is an all-time favorite
+- 🤖 Fascinated by AI and what machines can learn to do
+- 🧱 I like building things that are simple, useful, and easy to understand
+
+---
+
+## 📬 Get in Touch
+
+Feel free to explore my repos, open an issue, or just say hi!
